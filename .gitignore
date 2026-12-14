@@ -8,3 +8,4 @@ wheels/
 
 # Virtual environments
 .venv
+malicious_url_classifier.pkl
